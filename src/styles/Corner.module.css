@@ -1,0 +1,155 @@
+/* Container & Global Layout */
+.container {
+  min-height: 100vh;
+  padding: 2.5rem 4rem;
+  background-color: #f7f6f2; /* Soft off-white/cream background */
+  color: #2c302e;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Back Button */
+.backBtn {
+  background: transparent;
+  border: 1px solid #2c302e;
+  color: #2c302e;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  margin-bottom: 2.5rem;
+}
+
+.backBtn:hover {
+  background-color: #2c302e;
+  color: #ffffff;
+}
+
+/* 2-Column Responsive Layout */
+.contentLayout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3.5rem;
+  align-items: start;
+}
+
+/* Left Column: Image Section */
+.imageSection {
+  width: 60%;
+  height: 30%;
+  position: sticky;
+  top: 2.5rem;
+}
+
+.bedroomImg {
+  width: 100%;
+  height: auto;
+  max-height: 85vh;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Right Column: Information */
+.detailsSection {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.categoryTag {
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  font-weight: 700;
+  color: #5a6b5c; /* Soft muted green accent */
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 2.2rem;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  margin: -0.5rem 0 1rem 0;
+  color: #1a1c1b;
+}
+
+/* Info Blocks */
+.infoBlock {
+  background-color: #ffffff;
+  padding: 1.8rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.blockTitle {
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: #2c302e;
+  text-transform: uppercase;
+  border-bottom: 2px solid #f0eee9;
+  padding-bottom: 0.5rem;
+}
+
+.desc {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #4a504d;
+  margin: 0;
+}
+
+/* Lists */
+.featuresList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.featureItem {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #4a504d;
+  position: relative;
+  padding-left: 1.2rem;
+}
+
+.featureItem::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #5a6b5c;
+  font-weight: bold;
+}
+
+.featureItem strong {
+  color: #1a1c1b;
+}
+
+/* Responsive Breakdown for Tablets and Mobile */
+@media (max-width: 900px) {
+  .contentLayout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .container {
+    padding: 1.5rem;
+  }
+
+  .imageSection {
+    position: static;
+  }
+
+  .title {
+    font-size: 1.75rem;
+  }
+}

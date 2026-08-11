@@ -1,14 +1,19 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import styles from "../styles/Bedroom.module.css";
 
 const Bedroom = () => {
   const navigate = useNavigate();
 
+  // Page open hotay hi top par scroll karay ga
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
     <div className={styles.container}>
       {/* Back Button */}
-      <button className={styles.backBtn} onClick={() => navigate("/")}>
+      <button className={styles.backBtn} onClick={() => navigate("/Home")}>
         ← BACK TO HOME
       </button>
 
@@ -16,7 +21,7 @@ const Bedroom = () => {
         {/* Left Column: Image Section */}
         <div className={styles.imageSection}>
           <img
-            src="https://i.pinimg.com/736x/13/d1/f4/13d1f4478da2175b90e6fb89eced9c55.jpg"
+            src="https://i.pinimg.com/1200x/08/b8/f1/08b8f1df38ccc7d6e4fa461d97b57a27.jpg"
             alt="Bedroom View"
             className={styles.bedroomImg}
           />

@@ -4,6 +4,8 @@ import Home from "./pages/Home";
 import About from "./pages/About"; 
 import Contact from "./pages/Contact";
 import Bedroom from "./pages/Bedaroomm";
+import Corner from "./pages/Corner";
+import Studytable from "./pages/Studytable";
 
 function App() {
   const router = createBrowserRouter([
@@ -23,6 +25,14 @@ function App() {
         {
           path:"/Bedroom",
           element:<Bedroom/>
+        },
+        {
+          path:"/Corner",
+          element:<Corner/>
+        },
+        {
+          path:"/Studytable",
+          element:<Studytable/>
         },
       ],
     },

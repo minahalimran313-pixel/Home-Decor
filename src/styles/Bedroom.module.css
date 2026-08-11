@@ -1,3 +1,5 @@
+
+/* Container & Global Layout */
 .container {
   max-width: 1100px;
   margin: 0 auto;
@@ -6,8 +8,11 @@
   color: #2c2c2c;
   background-color: #faf9f6; /* Soft off-white backdrop */
   min-height: 100vh;
+  box-sizing: border-box;
+  overflow-x: hidden; /* Horizontal scrollbar se bachne ke liye */
 }
 
+/* Back Button */
 .backBtn {
   background: none;
   border: none;
@@ -15,7 +20,7 @@
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
-  margin-bottom: 40px;
+  margin-bottom: 30px;
   letter-spacing: 1.5px;
   display: inline-flex;
   align-items: center;
@@ -28,27 +33,33 @@
   transform: translateX(-4px);
 }
 
+/* 2-Column Responsive Layout */
 .contentLayout {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 40px; /* Thoda tight aur clean modern gap */
+  gap: 40px;
   align-items: start;
 }
 
+/* Left Column: Image Section */
 .imageSection {
   width: 100%;
+  /* Fix: Position sticky aur auto-scroll bug ko fix karne ke liye */
+  position: relative; 
+  top: 0;
 }
 
 .bedroomImg {
   width: 100%;
   height: auto;
   max-height: 550px;
-  border-radius: 16px; /* Elegant clean rounding */
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08); /* Minimal soft shadow */
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
   object-fit: cover;
   display: block;
 }
 
+/* Right Column: Information */
 .detailsSection {
   padding-left: 10px;
 }
@@ -60,6 +71,7 @@
   letter-spacing: 2px;
   display: inline-block;
   margin-bottom: 12px;
+  text-transform: uppercase;
 }
 
 .title {
@@ -75,37 +87,55 @@
   font-size: 15px;
   line-height: 1.7;
   color: #555555;
-  margin-bottom: 40px;
+  margin-bottom: 30px;
 }
 
+/* Info Blocks */
 .infoBlock {
   margin-bottom: 35px;
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(0, 0, 0, 0.04);
 }
 
 .blockTitle {
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 700;
   color: #1a1a1a;
   letter-spacing: 1px;
-  margin-bottom: 18px;
+  margin-top: 0;
+  margin-bottom: 16px;
   text-transform: uppercase;
+  border-bottom: 2px solid #f0eee9;
+  padding-bottom: 8px;
 }
 
+/* Lists */
 .featuresList {
-  padding-left: 16px;
+  padding-left: 18px;
   margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
 .featureItem {
-  margin-bottom: 14px;
   font-size: 14px;
   line-height: 1.6;
   color: #4a4a4a;
 }
 
+.featureItem strong {
+  color: #1a1a1a;
+}
+
+/* Color Palette Section */
 .paletteGrid {
   display: flex;
-  gap: 20px;
+  flex-wrap: wrap; /* Fix: Chhoti screens par overflow na ho */
+  gap: 16px;
   margin-top: 10px;
 }
 
@@ -120,7 +150,7 @@
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.05); /* Clean border look */
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.05);
   transition: transform 0.2s ease;
 }
 
@@ -134,11 +164,11 @@
   font-weight: 500;
 }
 
-/* Responsive Overrides */
+/* Enhanced Responsive Overrides */
 @media (max-width: 868px) {
   .contentLayout {
     grid-template-columns: 1fr;
-    gap: 30px;
+    gap: 24px;
   }
   
   .detailsSection {
@@ -146,10 +176,34 @@
   }
   
   .title {
-    font-size: 26px;
+    font-size: 24px;
   }
   
   .container {
-    padding: 30px 16px;
+    padding: 20px 16px;
+  }
+
+  .bedroomImg {
+    max-height: 380px;
+  }
+
+  .backBtn {
+    margin-bottom: 20px;
+  }
+}
+
+/* Extra Small Screens (Mobile) */
+@media (max-width: 480px) {
+  .paletteGrid {
+    gap: 12px;
+  }
+
+  .colorCircle {
+    width: 36px;
+    height: 36px;
+  }
+
+  .infoBlock {
+    padding: 16px;
   }
 }

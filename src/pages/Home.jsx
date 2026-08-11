@@ -51,11 +51,15 @@ const Home = () => {
           <img
             src="https://i.pinimg.com/736x/38/66/fd/3866fd169c4cc635cc6f9708606c3ab6.jpg"
             alt="Concept 2"
+            onClick={() => navigate("/corner")} // <-- Ye navigate karwayega
+        style={{ cursor: "pointer" }}        // Pointer cursor show hoga
           />
-          <img
-            src="https://i.pinimg.com/736x/5d/68/d2/5d68d213c16e109b9fcda0dab2d56935.jpg"
-            alt="Concept 3"
-          />
+         <img
+    src="https://i.pinimg.com/736x/d9/c4/f6/d9c4f646d978fecf08fee24cb73a1e1c.jpg"
+    alt="Study Table Concept"
+    onClick={() => navigate("/studytable")}
+    style={{ cursor: "pointer" }}
+  />
         </div>
 
         <button className={styles.btnPrimary}>GET STARTED</button>
