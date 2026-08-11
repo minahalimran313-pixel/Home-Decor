@@ -1,0 +1,239 @@
+/* Base Layout & Hero */
+.contactContainer {
+  font-family: Arial, sans-serif;
+  background: #fcfbf7;
+  color: #333;
+}
+
+.contactHero {
+  background: #557153;
+  color: #fff;
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.contactHero h1 {
+  font-size: 2.5rem;
+  margin: 0 0 0.5rem;
+}
+
+/* Main Grid Layout */
+.contactMain {
+  display: flex;
+  gap: 3rem;
+  max-width: 1100px;
+  margin: 4rem auto;
+  padding: 0 1.5rem;
+}
+
+/* Left Side (Info) */
+.infoSide {
+  flex: 1;
+}
+
+.tagline {
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #b86d3b;
+  letter-spacing: 2px;
+}
+
+.infoSide h2 {
+  font-size: 2rem;
+  margin: 0.5rem 0 1.5rem;
+}
+
+.infoDesc {
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 2rem;
+}
+
+.infoList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.infoItem {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.infoItem h4 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.infoItem p {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Right Side (Form) */
+.formSide {
+  flex: 1;
+  background: #ede9df;
+  padding: 2rem;
+  border-radius: 15px;
+}
+
+.contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.inputGroup label {
+  font-weight: bold;
+  font-size: 0.85rem;
+}
+
+.inputGroup input,
+.inputGroup textarea {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+/* Button */
+.submitBtn {
+  background: #b86d3b;
+  color: #fff;
+  border: none;
+  padding: 0.9rem;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contactMain {
+    flex-direction: column;
+    gap: 2rem;
+    margin: 2rem auto;
+  }
+}
+
+/* ==========================
+   Tablet Responsive
+========================== */
+@media (max-width: 768px) {
+
+  .contactHero {
+    padding: 3.5rem 1rem;
+  }
+
+  .contactHero h1 {
+    font-size: 2rem;
+  }
+
+  .contactHero p {
+    font-size: 1rem;
+  }
+
+  .contactMain {
+    flex-direction: column;
+    gap: 2rem;
+    margin: 3rem auto;
+    padding: 0 1.2rem;
+  }
+
+  .infoSide,
+  .formSide {
+    width: 100%;
+  }
+
+  .infoSide h2 {
+    font-size: 1.8rem;
+  }
+
+  .formSide {
+    padding: 1.8rem;
+  }
+}
+
+/* ==========================
+   Mobile Responsive
+========================== */
+@media (max-width: 480px) {
+
+  .contactHero {
+    padding: 3rem 1rem;
+  }
+
+  .contactHero h1 {
+    font-size: 1.7rem;
+  }
+
+  .contactHero p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .contactMain {
+    margin: 2rem auto;
+    padding: 0 1rem;
+    gap: 1.8rem;
+  }
+
+  .tagline {
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+  }
+
+  .infoSide h2 {
+    font-size: 1.5rem;
+    line-height: 1.3;
+  }
+
+  .infoDesc {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .infoItem {
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+
+  .infoItem h4 {
+    font-size: 0.95rem;
+  }
+
+  .infoItem p {
+    font-size: 0.85rem;
+  }
+
+  .formSide {
+    padding: 1.2rem;
+    border-radius: 10px;
+  }
+
+  .inputGroup label {
+    font-size: 0.8rem;
+  }
+
+  .inputGroup input,
+  .inputGroup textarea {
+    padding: 0.75rem;
+    font-size: 0.9rem;
+  }
+
+  .submitBtn {
+    width: 100%;
+    padding: 0.9rem;
+    font-size: 1rem;
+  }
+}

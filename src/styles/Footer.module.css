@@ -1,0 +1,179 @@
+.footer {
+  background: #2D3732;
+  color: #fff;
+  padding: 40px 20px 20px;
+  font-family: sans-serif;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+
+.column h3 {
+  color: #C48B60;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.column p, .column li {
+  color: #ccc;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.column a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.column a:hover {
+  color: #C48B60;
+}
+
+.socials a {
+  margin-right: 12px;
+  font-weight: bold;
+}
+
+.column form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.column input {
+  padding: 8px;
+  background: #3d4a43;
+  border: none;
+  color: #fff;
+  border-radius: 4px;
+}
+
+.column button {
+  padding: 8px;
+  background: #C48B60;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid #444;
+  font-size: 0.8rem;
+  color: #aaa;
+}
+/* ==========================
+   Tablet Responsive
+========================== */
+@media (max-width: 768px) {
+
+  .footer {
+    padding: 35px 20px 20px;
+  }
+
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .column h3 {
+    font-size: 1rem;
+  }
+
+  .column p,
+  .column li,
+  .column a {
+    font-size: 0.9rem;
+  }
+
+  .socials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .column input,
+  .column button {
+    width: 100%;
+  }
+}
+
+/* ==========================
+   Mobile Responsive
+========================== */
+@media (max-width: 480px) {
+
+  .footer {
+    padding: 30px 15px 15px;
+    text-align: center;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .column {
+    text-align: center;
+  }
+
+  .column h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+  }
+
+  .column p,
+  .column li,
+  .column a {
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  .column ul {
+    padding: 0;
+  }
+
+  .socials {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 10px;
+  }
+
+  .socials a {
+    margin: 0;
+  }
+
+  .column form {
+    width: 100%;
+  }
+
+  .column input,
+  .column button {
+    width: 100%;
+    font-size: 0.95rem;
+    padding: 10px;
+  }
+
+  .bottom {
+    margin-top: 20px;
+    padding-top: 15px;
+    font-size: 0.8rem;
+    line-height: 1.5;
+  }
+}
