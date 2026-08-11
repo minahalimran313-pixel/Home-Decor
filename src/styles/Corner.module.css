@@ -1,155 +1,208 @@
 /* Container & Global Layout */
 .container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #2c2c2c;
+  background-color: #faf9f6; /* Soft off-white backdrop */
   min-height: 100vh;
-  padding: 2.5rem 4rem;
-  background-color: #f7f6f2; /* Soft off-white/cream background */
-  color: #2c302e;
-  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   box-sizing: border-box;
+  overflow-x: hidden; /* Horizontal scrollbar se bachne ke liye */
 }
 
 /* Back Button */
 .backBtn {
-  background: transparent;
-  border: 1px solid #2c302e;
-  color: #2c302e;
-  padding: 0.6rem 1.2rem;
-  font-size: 0.85rem;
+  background: none;
+  border: none;
+  color: #556b2f;
+  font-size: 13px;
   font-weight: 600;
-  letter-spacing: 0.05em;
   cursor: pointer;
-  border-radius: 4px;
-  transition: all 0.3s ease;
-  margin-bottom: 2.5rem;
+  margin-bottom: 30px;
+  letter-spacing: 1.5px;
+  display: inline-flex;
+  align-items: center;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  opacity: 0.8;
 }
 
 .backBtn:hover {
-  background-color: #2c302e;
-  color: #ffffff;
+  opacity: 1;
+  transform: translateX(-4px);
 }
 
 /* 2-Column Responsive Layout */
 .contentLayout {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 3.5rem;
+  gap: 40px;
   align-items: start;
 }
 
 /* Left Column: Image Section */
 .imageSection {
-  width: 60%;
-  height: 30%;
-  position: sticky;
-  top: 2.5rem;
+  width: 100%;
+  /* Fix: Position sticky aur auto-scroll bug ko fix karne ke liye */
+  position: relative; 
+  top: 0;
 }
 
 .bedroomImg {
   width: 100%;
   height: auto;
-  max-height: 85vh;
+  max-height: 550px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
   object-fit: cover;
-  border-radius: 12px;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  display: block;
 }
 
 /* Right Column: Information */
 .detailsSection {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
+  padding-left: 10px;
 }
 
 .categoryTag {
-  font-size: 0.75rem;
-  letter-spacing: 0.15em;
+  color: #556b2f;
+  font-size: 11px;
   font-weight: 700;
-  color: #5a6b5c; /* Soft muted green accent */
+  letter-spacing: 2px;
+  display: inline-block;
+  margin-bottom: 12px;
   text-transform: uppercase;
 }
 
 .title {
-  font-size: 2.2rem;
-  font-weight: 300;
-  letter-spacing: 0.05em;
-  margin: -0.5rem 0 1rem 0;
-  color: #1a1c1b;
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 20px 0;
+  color: #1a1a1a;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+
+.desc {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #555555;
+  margin-bottom: 30px;
 }
 
 /* Info Blocks */
 .infoBlock {
+  margin-bottom: 35px;
   background-color: #ffffff;
-  padding: 1.8rem;
-  border-radius: 8px;
+  padding: 24px;
+  border-radius: 12px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
   border: 1px solid rgba(0, 0, 0, 0.04);
 }
 
 .blockTitle {
-  font-size: 0.95rem;
-  letter-spacing: 0.08em;
+  font-size: 14px;
   font-weight: 700;
+  color: #1a1a1a;
+  letter-spacing: 1px;
   margin-top: 0;
-  margin-bottom: 1rem;
-  color: #2c302e;
+  margin-bottom: 16px;
   text-transform: uppercase;
   border-bottom: 2px solid #f0eee9;
-  padding-bottom: 0.5rem;
-}
-
-.desc {
-  font-size: 0.95rem;
-  line-height: 1.7;
-  color: #4a504d;
-  margin: 0;
+  padding-bottom: 8px;
 }
 
 /* Lists */
 .featuresList {
-  list-style: none;
-  padding: 0;
+  padding-left: 18px;
   margin: 0;
   display: flex;
   flex-direction: column;
-  gap: 0.9rem;
+  gap: 12px;
 }
 
 .featureItem {
-  font-size: 0.9rem;
+  font-size: 14px;
   line-height: 1.6;
-  color: #4a504d;
-  position: relative;
-  padding-left: 1.2rem;
-}
-
-.featureItem::before {
-  content: "•";
-  position: absolute;
-  left: 0;
-  color: #5a6b5c;
-  font-weight: bold;
+  color: #4a4a4a;
 }
 
 .featureItem strong {
-  color: #1a1c1b;
+  color: #1a1a1a;
 }
 
-/* Responsive Breakdown for Tablets and Mobile */
-@media (max-width: 900px) {
+/* Color Palette Section */
+.paletteGrid {
+  display: flex;
+  flex-wrap: wrap; /* Fix: Chhoti screens par overflow na ho */
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.colorCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.colorCircle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.colorCard:hover .colorCircle {
+  transform: scale(1.08);
+}
+
+.colorName {
+  font-size: 11px;
+  color: #666;
+  font-weight: 500;
+}
+
+/* Enhanced Responsive Overrides */
+@media (max-width: 868px) {
   .contentLayout {
     grid-template-columns: 1fr;
-    gap: 2rem;
+    gap: 24px;
   }
-
-  .container {
-    padding: 1.5rem;
+  
+  .detailsSection {
+    padding-left: 0;
   }
-
-  .imageSection {
-    position: static;
-  }
-
+  
   .title {
-    font-size: 1.75rem;
+    font-size: 24px;
+  }
+  
+  .container {
+    padding: 20px 16px;
+  }
+
+  .bedroomImg {
+    max-height: 380px;
+  }
+
+  .backBtn {
+    margin-bottom: 20px;
+  }
+}
+
+/* Extra Small Screens (Mobile) */
+@media (max-width: 480px) {
+  .paletteGrid {
+    gap: 12px;
+  }
+
+  .colorCircle {
+    width: 36px;
+    height: 36px;
+  }
+
+  .infoBlock {
+    padding: 16px;
   }
 }
